@@ -1,28 +1,24 @@
 # Simple Interest Calculator
 
-This repository contains a simple interest calculator.
+## Introduction
+This project is a Simple Interest Calculator. It calculates simple interest based on user input.
 
-## What is Simple Interest?
-Simple Interest is calculated using the formula:
-**SI = (Principal × Rate × Time) / 100**
+## Project Name
+Simple Interest Calculator
 
-## Files
-- `simple-interest.sh` - Bash script to calculate simple interest
-  - Input: Principal amount
-  - Input: Rate of interest
-  - Input: Time period
-  - Output: Simple interest value
+## Description
+A calculator to compute simple interest based on user input with the following fields:
+- Principal amount
+- Rate of interest  
+- Time period
+
+## Formula
+Simple Interest = (Principal x Rate x Time) / 100
 
 ## Usage
-Run the script in your terminal:
 ```bash
 bash simple-interest.sh
 ```
 
 ## License
-Apache 2.0
-```
-
-Poi clicca **"Commit changes"** e inserisci nel campo della Question 1:
-```
-https://github.com/SIDd999-cloud/mcino-Introduction-to-Git-and-GitHub/blob/main/README.md
+Apache License 2.0
